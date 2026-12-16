@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "tier": "super-swarm",
+  "updated_at": "2026-12-16T11:30:00-06:00",
+  "agents": [
+    {
+      "id": "R1-lead",
+      "label": "squad 1 lead",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "references"
+    },
+    {
+      "id": "R1-1",
+      "label": "R1-1",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "references"
+    },
+    {
+      "id": "R1-2",
+      "label": "R1-2",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "references"
+    },
+    {
+      "id": "R1-3",
+      "label": "R1-3",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "references"
+    },
+    {
+      "id": "R1-4",
+      "label": "R1-4",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "references"
+    },
+    {
+      "id": "R2-lead",
+      "label": "squad 2 lead",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "options"
+    },
+    {
+      "id": "R2-1",
+      "label": "R2-1",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "options"
+    },
+    {
+      "id": "R2-2",
+      "label": "R2-2",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "options"
+    },
+    {
+      "id": "R2-3",
+      "label": "R2-3",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "options"
+    },
+    {
+      "id": "R2-4",
+      "label": "R2-4",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "options"
+    },
+    {
+      "id": "R3-lead",
+      "label": "squad 3 lead",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "bug hunter"
+    },
+    {
+      "id": "R3-1",
+      "label": "R3-1",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "bug hunter"
+    },
+    {
+      "id": "R3-2",
+      "label": "R3-2",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "error",
+      "task": "link would not load"
+    },
+    {
+      "id": "R3-3",
+      "label": "R3-3",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "bug hunter"
+    },
+    {
+      "id": "R3-4",
+      "label": "R3-4",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "bug hunter"
+    },
+    {
+      "id": "R4-lead",
+      "label": "squad 4 lead",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "risk check"
+    },
+    {
+      "id": "R4-1",
+      "label": "R4-1",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "risk check"
+    },
+    {
+      "id": "R4-2",
+      "label": "R4-2",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "risk check"
+    },
+    {
+      "id": "R4-3",
+      "label": "R4-3",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "risk check"
+    },
+    {
+      "id": "R4-4",
+      "label": "R4-4",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "risk check"
+    },
+    {
+      "id": "R5-lead",
+      "label": "squad 5 lead",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "tests and users"
+    },
+    {
+      "id": "R5-1",
+      "label": "R5-1",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "tests and users"
+    },
+    {
+      "id": "R5-2",
+      "label": "R5-2",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "tests and users"
+    },
+    {
+      "id": "R5-3",
+      "label": "R5-3",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "tests and users"
+    },
+    {
+      "id": "R5-4",
+      "label": "R5-4",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "tests and users"
+    }
+  ]
+}

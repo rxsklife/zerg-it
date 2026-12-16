@@ -1,0 +1,408 @@
+{
+  "version": 1,
+  "tier": "zerg-it",
+  "phase": "research",
+  "updated_at": "2026-12-16T11:30:00-06:00",
+  "agents": [
+    {
+      "id": "R1-lead",
+      "label": "squad 1 lead",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "references"
+    },
+    {
+      "id": "R1-1",
+      "label": "R1-1",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "references"
+    },
+    {
+      "id": "R1-2",
+      "label": "R1-2",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "references"
+    },
+    {
+      "id": "R1-3",
+      "label": "R1-3",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "references"
+    },
+    {
+      "id": "R1-4",
+      "label": "R1-4",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "references"
+    },
+    {
+      "id": "R2-lead",
+      "label": "squad 2 lead",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "options"
+    },
+    {
+      "id": "R2-1",
+      "label": "R2-1",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "options"
+    },
+    {
+      "id": "R2-2",
+      "label": "R2-2",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "options"
+    },
+    {
+      "id": "R2-3",
+      "label": "R2-3",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "options"
+    },
+    {
+      "id": "R2-4",
+      "label": "R2-4",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "options"
+    },
+    {
+      "id": "R3-lead",
+      "label": "squad 3 lead",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "bug hunter"
+    },
+    {
+      "id": "R3-1",
+      "label": "R3-1",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "bug hunter"
+    },
+    {
+      "id": "R3-2",
+      "label": "R3-2",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "bug hunter"
+    },
+    {
+      "id": "R3-3",
+      "label": "R3-3",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "error",
+      "task": "link would not load"
+    },
+    {
+      "id": "R3-4",
+      "label": "R3-4",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "bug hunter"
+    },
+    {
+      "id": "R4-lead",
+      "label": "squad 4 lead",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "risk check"
+    },
+    {
+      "id": "R4-1",
+      "label": "R4-1",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "risk check"
+    },
+    {
+      "id": "R4-2",
+      "label": "R4-2",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "risk check"
+    },
+    {
+      "id": "R4-3",
+      "label": "R4-3",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "risk check"
+    },
+    {
+      "id": "R4-4",
+      "label": "R4-4",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "risk check"
+    },
+    {
+      "id": "R5-lead",
+      "label": "squad 5 lead",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "tests and users"
+    },
+    {
+      "id": "R5-1",
+      "label": "R5-1",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "tests and users"
+    },
+    {
+      "id": "R5-2",
+      "label": "R5-2",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "tests and users"
+    },
+    {
+      "id": "R5-3",
+      "label": "R5-3",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "tests and users"
+    },
+    {
+      "id": "R5-4",
+      "label": "R5-4",
+      "group": "researcher",
+      "task_type": "research",
+      "status": "working",
+      "task": "tests and users"
+    },
+    {
+      "id": "A-lead",
+      "label": "crew A lead",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "layout crew"
+    },
+    {
+      "id": "A1",
+      "label": "A1",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "layout"
+    },
+    {
+      "id": "A2",
+      "label": "A2",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "layout"
+    },
+    {
+      "id": "A3",
+      "label": "A3",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "layout"
+    },
+    {
+      "id": "A4",
+      "label": "A4",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "layout"
+    },
+    {
+      "id": "B-lead",
+      "label": "crew B lead",
+      "group": "builder",
+      "task_type": "building",
+      "status": "blocked",
+      "task": "waiting on crew B"
+    },
+    {
+      "id": "B1",
+      "label": "B1",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "systems"
+    },
+    {
+      "id": "B2",
+      "label": "B2",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "systems"
+    },
+    {
+      "id": "B3",
+      "label": "B3",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "systems"
+    },
+    {
+      "id": "B4",
+      "label": "B4",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "systems"
+    },
+    {
+      "id": "C-lead",
+      "label": "crew C lead",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "polish crew"
+    },
+    {
+      "id": "C1",
+      "label": "C1",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "polish"
+    },
+    {
+      "id": "C2",
+      "label": "C2",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "polish"
+    },
+    {
+      "id": "C3",
+      "label": "C3",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "polish"
+    },
+    {
+      "id": "C4",
+      "label": "C4",
+      "group": "builder",
+      "task_type": "checking",
+      "status": "working",
+      "task": "polish"
+    },
+    {
+      "id": "C1-lead",
+      "label": "check 1 lead",
+      "group": "checker",
+      "task_type": "checking",
+      "status": "working",
+      "task": "check squad 1"
+    },
+    {
+      "id": "C1-1",
+      "label": "C1-1",
+      "group": "checker",
+      "task_type": "checking",
+      "status": "working",
+      "task": "tests"
+    },
+    {
+      "id": "C1-2",
+      "label": "C1-2",
+      "group": "checker",
+      "task_type": "checking",
+      "status": "working",
+      "task": "bug hunt"
+    },
+    {
+      "id": "C1-3",
+      "label": "C1-3",
+      "group": "checker",
+      "task_type": "checking",
+      "status": "working",
+      "task": "brief review"
+    },
+    {
+      "id": "C1-4",
+      "label": "C1-4",
+      "group": "checker",
+      "task_type": "checking",
+      "status": "working",
+      "task": "user walkthrough"
+    },
+    {
+      "id": "C2-lead",
+      "label": "check 2 lead",
+      "group": "checker",
+      "task_type": "checking",
+      "status": "working",
+      "task": "check squad 2"
+    },
+    {
+      "id": "C2-1",
+      "label": "C2-1",
+      "group": "checker",
+      "task_type": "checking",
+      "status": "working",
+      "task": "tests"
+    },
+    {
+      "id": "C2-2",
+      "label": "C2-2",
+      "group": "checker",
+      "task_type": "checking",
+      "status": "working",
+      "task": "bug hunt"
+    },
+    {
+      "id": "C2-3",
+      "label": "C2-3",
+      "group": "checker",
+      "task_type": "checking",
+      "status": "working",
+      "task": "brief review"
+    },
+    {
+      "id": "C2-4",
+      "label": "C2-4",
+      "group": "checker",
+      "task_type": "checking",
+      "status": "working",
+      "task": "user walkthrough"
+    }
+  ]
+}

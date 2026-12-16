@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "tier": "mega-swarm",
+  "updated_at": "2026-12-16T11:30:00-06:00",
+  "agents": [
+    {
+      "id": "A-lead",
+      "label": "crew A lead",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "layout crew"
+    },
+    {
+      "id": "A1",
+      "label": "A1",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "layout"
+    },
+    {
+      "id": "A2",
+      "label": "A2",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "layout"
+    },
+    {
+      "id": "A3",
+      "label": "A3",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "layout"
+    },
+    {
+      "id": "A4",
+      "label": "A4",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "layout"
+    },
+    {
+      "id": "B-lead",
+      "label": "crew B lead",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "systems crew"
+    },
+    {
+      "id": "B1",
+      "label": "B1",
+      "group": "builder",
+      "task_type": "building",
+      "status": "blocked",
+      "task": "waiting on menu data"
+    },
+    {
+      "id": "B2",
+      "label": "B2",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "systems"
+    },
+    {
+      "id": "B3",
+      "label": "B3",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "systems"
+    },
+    {
+      "id": "B4",
+      "label": "B4",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "systems"
+    },
+    {
+      "id": "C-lead",
+      "label": "crew C lead",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "polish crew"
+    },
+    {
+      "id": "C1",
+      "label": "C1",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "polish"
+    },
+    {
+      "id": "C2",
+      "label": "C2",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "polish"
+    },
+    {
+      "id": "C3",
+      "label": "C3",
+      "group": "builder",
+      "task_type": "building",
+      "status": "working",
+      "task": "polish"
+    },
+    {
+      "id": "C4",
+      "label": "C4",
+      "group": "builder",
+      "task_type": "checking",
+      "status": "working",
+      "task": "polish"
+    }
+  ]
+}

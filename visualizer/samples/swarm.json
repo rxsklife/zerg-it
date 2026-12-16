@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "tier": "swarm",
+  "updated_at": "2026-12-16T11:30:00-06:00",
+  "agents": [
+    {
+      "id": "lead",
+      "label": "lead",
+      "group": "lead",
+      "task_type": "idle",
+      "status": "working",
+      "task": "merging"
+    },
+    {
+      "id": "h1",
+      "label": "helper 1",
+      "group": "helper",
+      "task_type": "building",
+      "status": "working",
+      "task": "contact page"
+    },
+    {
+      "id": "h2",
+      "label": "helper 2",
+      "group": "helper",
+      "task_type": "building",
+      "status": "working",
+      "task": "form logic"
+    },
+    {
+      "id": "h3",
+      "label": "helper 3",
+      "group": "helper",
+      "task_type": "building",
+      "status": "working",
+      "task": "styling"
+    },
+    {
+      "id": "h4",
+      "label": "helper 4",
+      "group": "helper",
+      "task_type": "checking",
+      "status": "working",
+      "task": "test checklist"
+    }
+  ]
+}
