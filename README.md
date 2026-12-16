@@ -3,7 +3,7 @@
 <img src="assets/banner.png" alt="zerg-it banner: ZERG-IT, Rage-prompt. Mega-swarm. Super-swarm., with tier chips RAGE-PROMPT 1, SWARM 5, MEGA-SWARM 15, SUPER-SWARM 25, ZERG-IT 50" width="100%">
 
 <p align="center">
-<a href="https://video.twimg.com/amplify_video/2131769269457174529/vid/avc1/1440x1080/kMuUWb7sHeiGIgeR.mp4"><img src="assets/demo-poster.png" alt="Video demo: xQc on stream" width="900"></a>
+<a href="https://github.com/rxsklife/zerg-it/blob/main/assets/demo.mp4"><img src="assets/demo.gif" alt="Video demo: xQc on stream. Click for the full-quality video." width="600"></a>
 </p>
 
 # just zerg-it
